@@ -4,7 +4,7 @@ Strategy: Resolution-Jump Dodge Trio. Buy three uncorrelated favorite
 binary contracts (geopolitics ceasefire YES, AI-leaderboard YES, BTC-dip
 NO; prices 0.92-0.97 on 27 Dec 2026, resolving 31 Dec/1 Jan) with 90% of
 equity split equally, 4 tranches per contract = 12 fills by structure.
-Rest one venue-side limit sell per contract at 0.985 so the position
+Rest one venue-side limit sell per contract at 0.99 so the position
 banks before the binary resolution jump; after the bank, sit in cash.
 Local Monte Carlo (evaluate.py): a wide equal-weight favorite basket
 loses to one upset (P(MPPM>0) 0.55-0.64), all-in ruins on one upset
@@ -38,7 +38,7 @@ BASKET = [
 ]
 EXPOSURE = 0.90
 TRANCHES = 4
-TP_PRICE = "0.985"
+TP_PRICE = "0.99"  # 0.985 refused: price_increment 0.01 on some symbols
 PRICE_BAND = (0.80, 0.985)  # refuse entry outside favorite band
 
 
