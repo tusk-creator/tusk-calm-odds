@@ -33,7 +33,7 @@ BASKET = [
      "Israel x Iran ceasefire continues through December 31?", 0),
     ("WILL_OPENAI_HAVE_THE_BEST_AI_MODEL_AT_TH_E286135C_YES.POLYMARKET",
      "Will OpenAI have the best AI model at the end of December 2026?", 0),
-    ("WILL_BITCOIN_DIP_TO_40000_BY_DECEMBER_31_E4B4F639_NO.POLYMARKET",
+    ("WILL_BITCOIN_DIP_TO_40000_BY_DECEMBER_31_5AFB6E1A_NO.POLYMARKET",
      "Will Bitcoin dip to $40,000 by December 31, 2026?", 1),
 ]
 EXPOSURE = 0.90
